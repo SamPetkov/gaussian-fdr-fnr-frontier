@@ -1,5 +1,7 @@
 # False discovery and false nondiscovery under one Gaussian factor
 
+[Lean proofs](lean/) · [Scope and assumptions](lean/SCOPE.md) · [Axiom checks for 58 declarations](lean/VERIFICATION.md) · [Replay instructions](lean/REPLAY.md)
+
 Samuil Petkov · Department of Physics, École normale supérieure, Université PSL
 
 [Hexagon 2611.00659v1](https://hexagonmath.org/2611.00659v1) · [PDF](https://hexagonmath.org/pdf/2611.00659v1) · [LaTeX source](paper/main.tex)
@@ -40,7 +42,7 @@ Use Python 3.10 or later with its standard library.
 python -B check_witness.py
 ~~~
 
-[The checker](check_witness.py) evaluates rational lower bounds for $e$ and $\pi$, verifies the last step of the Mills estimate and checks both fractions and the endpoint margin. It takes the analytical tail inequality and the formulas for the threshold curve as inputs. The limiting frontier and separable-gap theorems are proved in the paper. No Lean proof is included.
+[The checker](check_witness.py) evaluates rational lower bounds for $e$ and $\pi$, verifies the last step of the Mills estimate and checks both fractions and the endpoint margin. It takes the analytical tail inequality and the formulas for the threshold curve as inputs. The limiting frontier and separable-gap theorems are proved in the paper.
 
 ## Source and attribution
 
