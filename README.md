@@ -1,5 +1,7 @@
 # False discovery and false nondiscovery under one Gaussian factor
 
+[Single-column PDF](reading-edition/main.pdf) · [LaTeX source](reading-edition/main.tex)
+
 [Lean proofs](lean/) · [Scope and assumptions](lean/SCOPE.md) · [Axiom checks for 58 declarations](lean/VERIFICATION.md) · [Replay instructions](lean/REPLAY.md)
 
 Samuil Petkov · Department of Physics, École normale supérieure, Université PSL
